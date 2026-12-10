@@ -15,9 +15,9 @@ classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS In
 
 
 [project.urls]
-Homepage = "https://github.com/corbet-foss/cfarewell#readme"
-Repository = "https://github.com/corbet-foss/cfarewell"
-Issues = "https://github.com/corbet-foss/cfarewell/issues"
+Homepage = "https://git.corbet.ch/corbet-libre/cfarewell"
+Repository = "https://git.corbet.ch/corbet-libre/cfarewell"
+Issues = "https://git.corbet.ch/corbet-libre/cfarewell/issues"
 
 [project.scripts]
 cfarewell = "cfarewell.__main__:main"
